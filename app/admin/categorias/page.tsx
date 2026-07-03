@@ -1,3 +1,5 @@
+'use client'
+
 import { useState } from 'react'
 import { Plus, Pencil, Trash2 } from 'lucide-react'
 import { AdminSearchBar } from '@/components/admin/admin-search-bar'

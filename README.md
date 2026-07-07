@@ -1,33 +1,98 @@
-# UMAD_AI_Assistant
+# UMAD AI Assistant 
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+Asistente inteligente desarrollado para la Universidad Madero (UMAD) con el objetivo de brindar apoyo a estudiantes, docentes y personal administrativo mediante inteligencia artificial generativa.
 
-## Built with v0
+El sistema permite realizar consultas académicas, obtener información institucional y demostrar cómo la IA puede integrarse dentro de un entorno universitario para mejorar la experiencia de los usuarios.
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+## Características
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_QmwzhDP2BNnF0Q8WX2TxWAeM5CsO)
+- Autenticación de usuarios.
+- Control de acceso mediante roles.
+- Interfaz moderna y responsiva.
+- Integración con Google Gemini AI.
+- Chat conversacional con IA.
+- Arquitectura basada en Next.js.
+- Diseño escalable para futuras funcionalidades.
 
-## Getting Started
+## Tecnologías
 
-First, run the development server:
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Google Gemini API
+- Firebase Authentication (si lo utilizas)
+- Vercel
+
+## Estructura del proyecto
+
+```
+app/
+components/
+lib/
+public/
+styles/
+```
+
+## Instalación
+
+Clonar el repositorio
+
+```bash
+git clone https://github.com/usuario/UMAD_AI_Assistant.git
+```
+
+Entrar al proyecto
+
+```bash
+cd UMAD_AI_Assistant
+```
+
+Instalar dependencias
+
+```bash
+npm install
+```
+
+Crear el archivo `.env.local`
+
+```env
+GEMINI_API_KEY=TU_API_KEY
+```
+
+Ejecutar el proyecto
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abrir
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-## Learn More
+## Objetivo
 
-To learn more, take a look at the following resources:
+Este proyecto fue desarrollado como una demostración funcional del potencial de la inteligencia artificial dentro del ámbito universitario, mostrando cómo un asistente inteligente puede apoyar procesos de orientación, consulta de información y atención a la comunidad estudiantil.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
+## Trabajo futuro
+
+- Base de conocimientos institucional.
+- Historial de conversaciones.
+- Dashboard para administradores.
+- Gestión de documentos.
+- Integración con servicios universitarios.
+- Soporte para múltiples modelos de IA.
+
+## Autora
+
+**Samantha Ixchel Cruz Techalote**
+
+Estudiante de Ingeniería de Software
+
+Universidad Madero
+
+---
+
+Proyecto desarrollado con fines académicos y de demostración tecnológica.
